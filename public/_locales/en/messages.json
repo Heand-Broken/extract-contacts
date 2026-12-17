@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Extract Contacts — web pages to a local address book"
+  },
+  "extDesc": {
+    "message": "Capture Person, Organization and ContactPoint details from any page into a local address book. Export vCard, CSV or Markdown. No account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Extract Contacts"
+  },
+  "cmdOpen": {
+    "message": "Open the Extract Contacts side panel"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾联 Extract — 网页联系人变本地通讯录"
+  },
+  "extDesc": {
+    "message": "从任意网页采集 Person、Organization、ContactPoint、微数据与 vCard 联系人，本地汇总，导出 vCard / CSV / Markdown。无账号、不上传、不猜测。"
+  },
+  "actionTitle": {
+    "message": "打开拾联 Extract"
+  },
+  "cmdOpen": {
+    "message": "打开拾联 Extract 侧边栏"
+  }
+}
